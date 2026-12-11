@@ -1,0 +1,97 @@
+Project Summary
+
+# Project Name: K9 Training Supply
+
+## Project Description
+
+K9 Training Supply is a web-based application developed to provide users with an online catalog of dog training products and basic shopping cart functionality. Users can browse available products, add items to their shopping cart, update quantities, remove products, and complete the checkout process. The application uses PHP and MySQL to manage product information and shopping cart operations. The application was also organized using the Model-View-Controller (MVC) architecture to separate database operations, application logic, and presentation.
+
+## Project Tasks
+
+- **Task 1: Set Up the Development Environment**
+  - Install and configure XAMPP.
+  - Configure Apache and MySQL.
+  - Set up the project in Visual Studio Code.
+  - Create the project directory and organize files.
+
+- **Task 2: Design and Create the Database**
+  - Create the K9 Training Supply database.
+  - Develop tables for products, orders, and order items.
+  - Import product information into the database.
+
+- **Task 3: Develop the Product Catalog**
+  - Connect the PHP application to the MySQL database.
+  - Retrieve product information from the database.
+  - Display product IDs, descriptions, and prices.
+
+- **Task 4: Develop Shopping Cart Functionality**
+  - Implement the ability to add products to the cart.
+  - Allow users to update product quantities.
+  - Allow users to remove products from the cart.
+  - Display selected products and quantities.
+
+- **Task 5: Implement Cart Calculations and Checkout**
+  - Calculate the shopping cart subtotal.
+  - Calculate sales tax and shipping charges.
+  - Display the final order total.
+  - Implement checkout functionality to clear the shopping cart.
+
+- **Task 6: Implement MVC Architecture**
+  - Separate the application into configuration, models, controllers, and views.
+  - Create Product and Cart models.
+  - Develop ProductController and CartController.
+  - Organize the application to improve readability and maintainability.
+
+- **Task 7: Test the Application**
+  - Test product catalog display.
+  - Test adding, updating, and removing cart items.
+  - Verify subtotal, tax, shipping, and total calculations.
+  - Test checkout functionality.
+  - Document testing procedures and results.
+
+- **Task 8: Complete Project Documentation and Submission**
+  - Update the project plan.
+  - Document application testing.
+  - Maintain and submit the project through GitHub.
+
+## Project Skills Learned
+
+- Developing web applications using PHP.
+- Creating and managing MySQL databases.
+- Connecting PHP applications to databases using PDO.
+- Writing SQL queries to retrieve database information.
+- Implementing shopping cart functionality.
+- Using PHP sessions to maintain cart information.
+- Organizing applications using the MVC architecture.
+- Testing and troubleshooting application features.
+- Managing project files and version control with GitHub.
+- Creating technical documentation and project reports.
+
+## Language Used
+
+- **PHP:** Used for backend application logic and database interaction.
+- **MySQL:** Used to store and manage product, order, and order item information.
+- **HTML:** Used to structure and display application pages.
+- **SQL:** Used to create database tables and retrieve information.
+
+## Development Process Used
+
+- **Iterative Development:** The application was developed in stages, with individual features implemented and tested throughout the project.
+- **Model-View-Controller (MVC):** The application was reorganized using MVC to separate database operations, application logic, and presentation.
+
+## Notes
+
+- XAMPP is required to run the application locally.
+- Apache and MySQL must be running through the XAMPP Control Panel.
+- The `k9_training_supply.sql` file must be imported into phpMyAdmin.
+- Database connection settings are located in `config/db_connect.php`.
+- The project should be placed in the XAMPP `htdocs` directory.
+- The application can be accessed locally through a web browser at `http://localhost/k9_training_supply/`.
+
+## Link to Project
+
+[Insert GitHub Repository URL]
+
+## License
+
+This project was developed for educational purposes as part of the PHP Web Application course at ECPI University.
